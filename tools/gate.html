@@ -36,7 +36,7 @@ input:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-of
 <script>{
 const D={{DATA}};
 const u=s=>Uint8Array.from(atob(s),ch=>ch.charCodeAt(0));
-const K='csc-gate:'+location.pathname;
+const K='gate:'+location.pathname.split('/')[1];
 async function open(pw,quiet){
   try{
     const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
